@@ -1,0 +1,72 @@
+{
+  "case_id": "HS-KL-2026-001",
+  "action_type": "sa_thai",
+  "employer": {
+    "name": "Công ty TNHH Mẫu Việt Nam",
+    "tax_code": "0100000000",
+    "address": "Số 10 Phố Mẫu, Quận Hoàn Kiếm, Thành phố Hà Nội",
+    "representative_name": "Trần Thị B",
+    "representative_title": "Giám đốc",
+    "total_employees": 85,
+    "has_registered_internal_rules": true,
+    "internal_rules_reg_number": "123/TB-SLĐTBXH",
+    "internal_rules_reg_date": "2024-03-15",
+    "violation_specified_in_rules": true
+  },
+  "employee": {
+    "full_name": "Nguyen Van A",
+    "employee_code": "NV-0099",
+    "dob": "1992-05-10",
+    "id_number": "001092000000",
+    "position": "Nhân viên Kinh doanh",
+    "department": "Phòng Kinh doanh",
+    "contract_type": "khong_xac_dinh_thoi_han",
+    "contract_number": "HDLD-2021-099",
+    "contract_start_date": "2021-01-01",
+    "termination_date": "2026-07-15",
+    "is_pregnant": false,
+    "is_maternity_leave": false,
+    "is_nursing_child_under_12m": false,
+    "is_on_sick_leave": false,
+    "is_detained_or_under_investigation": false,
+    "is_union_member": true
+  },
+  "discipline_procedure": {
+    "violation_description": "Tiết lộ bảng giá nội bộ và danh sách khách hàng cho đối thủ cạnh tranh",
+    "is_financial_asset_or_secret_violation": true,
+    "violation_date": "2026-05-10",
+    "discovery_date": "2026-05-12",
+    "suspension_days_excluded": 0,
+    "meeting_notice_sent_date": "2026-06-22",
+    "meeting_date": "2026-07-01",
+    "union_invited": true,
+    "union_attended": true,
+    "employee_present_or_notified": true,
+    "defense_right_guaranteed": true,
+    "evidence_items": [
+      "Biên bản ghi nhận sự việc ngày 12/05/2026",
+      "Nhật ký gửi email hệ thống DLP ngày 10/05/2026",
+      "Bản tường trình của người lao động ngày 13/05/2026"
+    ],
+    "advance_notice_sent_date": "2026-07-01",
+    "required_for_unilateral_termination": false
+  },
+  "compensation": {
+    "avg_salary_6m_vnd": 22000000,
+    "current_contract_salary_vnd": 22000000,
+    "total_worked_months": 66,
+    "bhtn_covered_months": 60,
+    "prior_compensated_months": 0,
+    "unused_annual_leave_days": 5.5,
+    "standard_working_days_per_month": 26,
+    "dispute_unworked_days_estimate": 90,
+    "employer_refuses_reinstatement": true,
+    "violated_notice_days": 0
+  },
+  "document_metadata": {
+    "place": "Hà Nội",
+    "decision_number": "18/QĐ-KL",
+    "decision_date": "2026-07-15",
+    "minutes_number": "15/BB-HĐKL"
+  }
+}

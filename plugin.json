@@ -1,0 +1,13 @@
+{
+  "name": "vn-labor-discipline-dispute-2026",
+  "version": "1.0.0",
+  "description": "Thẩm định quy trình kỷ luật sa thải, chấm dứt HĐLĐ theo BLLĐ 2019 và NĐ 145/2020, tính trợ cấp thôi việc, mất việc và xuất hồ sơ chuẩn NĐ 30/2020.",
+  "author": {
+    "name": "VBC"
+  },
+  "license": "MIT",
+  "skills": [
+    "skills/vn-labor-discipline-dispute-2026"
+  ],
+  "icon": "assets/icon.svg"
+}
